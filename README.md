@@ -1,16 +1,35 @@
-## Hi there 👋
+## 👋 Olá! Eu sou o Enzo Alves
 
-<!--
-**alvezqz/alvezqz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de programação  
+💻 Desenvolvedor em formação, com foco em back-end e fundamentos de software
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias em estudo
+- Java
+- C#
+- SQL / Banco de Dados
+- Lógica de Programação
+- Programação Orientada a Objetos (POO)
+
+---
+
+### 📚 O que você vai encontrar aqui
+- Exercícios práticos de programação
+- Projetos acadêmicos e pessoais
+- Aplicações simples focadas em aprendizado
+- Evolução constante dos estudos
+
+---
+
+### 🎯 Objetivo
+Construir uma base sólida em desenvolvimento de software e evoluir para oportunidades como **estagiário ou desenvolvedor júnior**.
+
+---
+
+### 🔗 Conecte-se comigo
+- 💼 LinkedIn: https://www.linkedin.com/in/enzo-sardinha-7038812b1/
+
+---
+
+📌 *Sempre aprendendo, praticando e evoluindo.*
