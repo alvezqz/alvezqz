@@ -11,6 +11,7 @@
 - SQL / Banco de Dados
 - Lógica de Programação
 - Programação Orientada a Objetos (POO)
+- Montagem e Manuntenção de Computadores
 
 ---
 
